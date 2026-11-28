@@ -12,9 +12,8 @@
   <name>Kirisame</name>
   <summary>Visual novel library and player for KiriKiri and ONScripter games</summary>
 
-  <developer>
-    <name translatable="no">pigyee</name>
-    <id translatable="no">io.github.pigyee</id>
+  <developer id="io.github.pigyee">
+ <name translatable="no">pigyee</name>
   </developer>
   <update_contact>pigyee@users.noreply.github.com</update_contact>
 
